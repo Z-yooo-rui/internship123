@@ -1,11 +1,11 @@
 {
  "meta": {
-  "fetched_at": "2026-11-26T11:02:06+08:00",
-  "fetched_at_display": "2026-11-26 11:02",
-  "source_total": 880,
-  "source_count": 880,
-  "kept_count": 880,
-  "intern_count": 516,
+  "fetched_at": "2026-11-30T10:55:03+08:00",
+  "fetched_at_display": "2026-11-30 10:55",
+  "source_total": 879,
+  "source_count": 879,
+  "kept_count": 879,
+  "intern_count": 515,
   "campus_count": 364,
   "ai_count": 542,
   "game_count": 260,
@@ -37,7 +37,7 @@
    },
    {
     "name": "产品",
-    "count": 40
+    "count": 39
    },
    {
     "name": "市场",
@@ -154,12 +154,12 @@
     "count": 2
    },
    {
-    "name": "金融产品",
+    "name": "公共关系",
     "count": 2
    },
    {
-    "name": "公共关系",
-    "count": 2
+    "name": "金融产品",
+    "count": 1
    }
   ],
   "edus": [
@@ -169,7 +169,7 @@
    },
    {
     "name": "本科",
-    "count": 96
+    "count": 95
    },
    {
     "name": "硕士",
@@ -191,7 +191,7 @@
    },
    {
     "name": "数理 / 统计",
-    "count": 243
+    "count": 242
    },
    {
     "name": "设计 / 艺术",
@@ -199,11 +199,11 @@
    },
    {
     "name": "人文 / 社科",
-    "count": 116
+    "count": 115
    },
    {
     "name": "金融 / 商科",
-    "count": 44
+    "count": 43
    },
    {
     "name": "不限",
@@ -214,7 +214,7 @@
    "青云计划-实习生": 349,
    "青云计划-应届生": 259,
    "应届毕业生": 105,
-   "应届实习": 94,
+   "应届实习": 93,
    "日常实习": 68,
    "项目实习生": 5
   },
@@ -225,7 +225,7 @@
    },
    {
     "name": "北京",
-    "count": 414
+    "count": 413
    },
    {
     "name": "上海",
@@ -233,7 +233,7 @@
    },
    {
     "name": "广州",
-    "count": 146
+    "count": 145
    },
    {
     "name": "成都",
@@ -245,7 +245,7 @@
    },
    {
     "name": "中国香港",
-    "count": 9
+    "count": 8
    },
    {
     "name": "西安",
@@ -299,7 +299,7 @@
    },
    {
     "name": "CSIG",
-    "count": 229
+    "count": 227
    },
    {
     "name": "WXG",
@@ -315,7 +315,7 @@
    },
    {
     "name": "S1",
-    "count": 34
+    "count": 33
    },
    {
     "name": "S3",
@@ -690,8 +690,7 @@
     "深圳总部",
     "北京",
     "上海",
-    "重庆",
-    "广州"
+    "重庆"
    ],
    "fid": 231,
    "familyId": "2",
@@ -1501,13 +1500,11 @@
    "label": "应届实习",
    "type": "intern",
    "bgs": [
-    "CSIG",
     "IEG",
     "WXG"
    ],
    "cities": [
     "深圳总部",
-    "北京",
     "上海",
     "广州"
    ],
@@ -11178,31 +11175,6 @@
    "url": "https://join.qq.com/post_detail.html?postid=1227032278660950017"
   },
   {
-   "id": "1226957068180006912",
-   "title": "金融合规",
-   "project": "应届实习",
-   "label": "应届实习",
-   "type": "intern",
-   "bgs": [
-    "S1"
-   ],
-   "cities": [
-    "中国香港"
-   ],
-   "fid": 219,
-   "familyId": "3",
-   "family": "产品",
-   "subFamily": "金融产品",
-   "edu": "本科",
-   "majors": [
-    "人文 / 社科",
-    "数理 / 统计",
-    "金融 / 商科"
-   ],
-   "tags": [],
-   "url": "https://join.qq.com/post_detail.html?postid=1226957068180006912"
-  },
-  {
    "id": "1226908073827117056",
    "title": "内容创作",
    "project": "日常实习",
@@ -14146,7 +14118,6 @@
    "label": "应届毕业生",
    "type": "campus",
    "bgs": [
-    "CSIG",
     "PCG"
    ],
    "cities": [
