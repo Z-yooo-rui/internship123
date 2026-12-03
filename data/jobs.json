@@ -1,7 +1,7 @@
 {
  "meta": {
-  "fetched_at": "2026-11-30T10:55:03+08:00",
-  "fetched_at_display": "2026-11-30 10:55",
+  "fetched_at": "2026-12-04T05:46:15+08:00",
+  "fetched_at_display": "2026-12-04 05:46",
   "source_total": 879,
   "source_count": 879,
   "kept_count": 879,
@@ -12,8 +12,8 @@
   "both_count": 152,
   "dropped_count": 0,
   "merged_duplicates": 0,
-  "detail_cache_total": 883,
-  "detail_fetched": 1,
+  "detail_cache_total": 884,
+  "detail_fetched": 2,
   "detail_failed": 0,
   "subfamily_coverage": 0.994,
   "edu_coverage": 0.684,
@@ -225,7 +225,7 @@
    },
    {
     "name": "北京",
-    "count": 413
+    "count": 414
    },
    {
     "name": "上海",
@@ -233,7 +233,7 @@
    },
    {
     "name": "广州",
-    "count": 145
+    "count": 146
    },
    {
     "name": "成都",
@@ -689,8 +689,8 @@
     "西安",
     "深圳总部",
     "北京",
-    "上海",
-    "重庆"
+    "重庆",
+    "上海"
    ],
    "fid": 231,
    "familyId": "2",
@@ -2203,6 +2203,29 @@
    "majors": [],
    "tags": [],
    "url": "https://join.qq.com/post_detail.html?postid=-2"
+  },
+  {
+   "id": "1325579286199098368",
+   "title": "WorkBuddy—基于经验数据训练提升大模型Agent能力研究",
+   "project": "青云计划-实习生",
+   "label": "实习生 青云计划",
+   "type": "intern",
+   "bgs": [
+    "CSIG"
+   ],
+   "cities": [
+    "深圳总部"
+   ],
+   "fid": 753,
+   "familyId": "7",
+   "family": "AI 研究",
+   "subFamily": "智能体 / 强化学习",
+   "edu": "博士",
+   "majors": [],
+   "tags": [
+    "ai"
+   ],
+   "url": "https://join.qq.com/post_detail.html?postid=1325579286199098368"
   },
   {
    "id": "1317552342102892545",
@@ -5515,29 +5538,6 @@
     "ai"
    ],
    "url": "https://join.qq.com/post_detail.html?postid=1231829074692139104"
-  },
-  {
-   "id": "1231829074692139103",
-   "title": "腾讯云CodeBuddy—利用强化学习方法基于经验数据训练提升大模型Agent能力研究",
-   "project": "青云计划-实习生",
-   "label": "实习生 青云计划",
-   "type": "intern",
-   "bgs": [
-    "CSIG"
-   ],
-   "cities": [
-    "深圳总部"
-   ],
-   "fid": 753,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "智能体 / 强化学习",
-   "edu": "博士",
-   "majors": [],
-   "tags": [
-    "ai"
-   ],
-   "url": "https://join.qq.com/post_detail.html?postid=1231829074692139103"
   },
   {
    "id": "1231829074692139102",
@@ -11450,6 +11450,7 @@
    "cities": [
     "深圳总部",
     "上海",
+    "广州",
     "成都",
     "杭州"
    ],
@@ -15823,7 +15824,7 @@
   },
   {
    "id": "1292597531922250752",
-   "title": "WorkBuddy/CodeBuddy—利用强化学习方法基于经验数据训练提升大模型Agent能力研究",
+   "title": "WorkBuddy—基于经验数据训练提升大模型Agent能力研究",
    "project": "青云计划-应届生",
    "label": "应届毕业生 青云计划",
    "type": "campus",
@@ -22468,7 +22469,8 @@
     "CSIG"
    ],
    "cities": [
-    "深圳总部"
+    "深圳总部",
+    "北京"
    ],
    "fid": 78,
    "familyId": "5",
