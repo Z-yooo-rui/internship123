@@ -1,27 +1,27 @@
 {
  "meta": {
-  "fetched_at": "2026-12-04T05:46:15+08:00",
-  "fetched_at_display": "2026-12-04 05:46",
-  "source_total": 879,
-  "source_count": 879,
-  "kept_count": 879,
-  "intern_count": 515,
-  "campus_count": 364,
-  "ai_count": 542,
-  "game_count": 260,
-  "both_count": 152,
+  "fetched_at": "2026-12-07T22:06:49+08:00",
+  "fetched_at_display": "2026-12-07 22:06",
+  "source_total": 872,
+  "source_count": 872,
+  "kept_count": 872,
+  "intern_count": 510,
+  "campus_count": 362,
+  "ai_count": 535,
+  "game_count": 258,
+  "both_count": 150,
   "dropped_count": 0,
   "merged_duplicates": 0,
   "detail_cache_total": 884,
   "detail_fetched": 2,
   "detail_failed": 0,
   "subfamily_coverage": 0.994,
-  "edu_coverage": 0.684,
-  "major_coverage": 0.761,
+  "edu_coverage": 0.681,
+  "major_coverage": 0.759,
   "families": [
    {
     "name": "AI 研究",
-    "count": 603
+    "count": 596
    },
    {
     "name": "技术",
@@ -47,7 +47,7 @@
   "subFamilies": [
    {
     "name": "多模态 / 视觉 / 语音",
-    "count": 225
+    "count": 218
    },
    {
     "name": "智能体 / 强化学习",
@@ -173,25 +173,25 @@
    },
    {
     "name": "硕士",
-    "count": 468
+    "count": 462
    },
    {
     "name": "博士",
-    "count": 37
+    "count": 36
    }
   ],
   "majors": [
    {
     "name": "计算机 / 软件",
-    "count": 582
+    "count": 575
    },
    {
     "name": "电子 / 通信",
-    "count": 268
+    "count": 263
    },
    {
     "name": "数理 / 统计",
-    "count": 242
+    "count": 240
    },
    {
     "name": "设计 / 艺术",
@@ -211,8 +211,8 @@
    }
   ],
   "projects": {
-   "青云计划-实习生": 349,
-   "青云计划-应届生": 259,
+   "青云计划-实习生": 344,
+   "青云计划-应届生": 257,
    "应届毕业生": 105,
    "应届实习": 93,
    "日常实习": 68,
@@ -221,7 +221,7 @@
   "cities": [
    {
     "name": "深圳总部",
-    "count": 579
+    "count": 572
    },
    {
     "name": "北京",
@@ -237,7 +237,7 @@
    },
    {
     "name": "成都",
-    "count": 56
+    "count": 55
    },
    {
     "name": "杭州",
@@ -291,7 +291,7 @@
   "bgs": [
    {
     "name": "TEG",
-    "count": 293
+    "count": 286
    },
    {
     "name": "IEG",
@@ -307,7 +307,7 @@
    },
    {
     "name": "PCG",
-    "count": 105
+    "count": 106
    },
    {
     "name": "CDG",
@@ -689,8 +689,8 @@
     "西安",
     "深圳总部",
     "北京",
-    "重庆",
-    "上海"
+    "上海",
+    "重庆"
    ],
    "fid": 231,
    "familyId": "2",
@@ -1830,6 +1830,7 @@
     "CDG",
     "CSIG",
     "IEG",
+    "PCG",
     "TEG",
     "WXG"
    ],
@@ -10031,137 +10032,6 @@
    "url": "https://join.qq.com/post_detail.html?postid=1231829074687944747"
   },
   {
-   "id": "1231829074687944746",
-   "title": "混元多模态-视觉智能体强化学习关键技术研究",
-   "project": "青云计划-实习生",
-   "label": "实习生 青云计划",
-   "type": "intern",
-   "bgs": [
-    "TEG"
-   ],
-   "cities": [
-    "深圳总部"
-   ],
-   "fid": 752,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "多模态 / 视觉 / 语音",
-   "edu": "硕士",
-   "majors": [
-    "数理 / 统计",
-    "电子 / 通信",
-    "计算机 / 软件"
-   ],
-   "tags": [
-    "ai"
-   ],
-   "url": "https://join.qq.com/post_detail.html?postid=1231829074687944746"
-  },
-  {
-   "id": "1231829074687944745",
-   "title": "混元多模态-视觉生成强化学习关键技术研究",
-   "project": "青云计划-实习生",
-   "label": "实习生 青云计划",
-   "type": "intern",
-   "bgs": [
-    "TEG"
-   ],
-   "cities": [
-    "深圳总部"
-   ],
-   "fid": 752,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "多模态 / 视觉 / 语音",
-   "edu": "硕士",
-   "majors": [
-    "数理 / 统计",
-    "电子 / 通信",
-    "计算机 / 软件"
-   ],
-   "tags": [
-    "ai"
-   ],
-   "url": "https://join.qq.com/post_detail.html?postid=1231829074687944745"
-  },
-  {
-   "id": "1231829074687944744",
-   "title": "混元多模态-面向多模态强化的全异步训推解耦系统与极致分布式架构的研究",
-   "project": "青云计划-实习生",
-   "label": "实习生 青云计划",
-   "type": "intern",
-   "bgs": [
-    "TEG"
-   ],
-   "cities": [
-    "深圳总部"
-   ],
-   "fid": 752,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "多模态 / 视觉 / 语音",
-   "edu": "博士",
-   "majors": [
-    "计算机 / 软件"
-   ],
-   "tags": [
-    "ai"
-   ],
-   "url": "https://join.qq.com/post_detail.html?postid=1231829074687944744"
-  },
-  {
-   "id": "1231829074687944743",
-   "title": "混元多模态-面向多模态低精度强化学习的稳定训练架构和数值对齐系统的研究",
-   "project": "青云计划-实习生",
-   "label": "实习生 青云计划",
-   "type": "intern",
-   "bgs": [
-    "TEG"
-   ],
-   "cities": [
-    "深圳总部"
-   ],
-   "fid": 752,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "多模态 / 视觉 / 语音",
-   "edu": "硕士",
-   "majors": [
-    "计算机 / 软件"
-   ],
-   "tags": [
-    "ai"
-   ],
-   "url": "https://join.qq.com/post_detail.html?postid=1231829074687944743"
-  },
-  {
-   "id": "1231829074687944742",
-   "title": "混元多模态-统一音频生成大模型研究",
-   "project": "青云计划-实习生",
-   "label": "实习生 青云计划",
-   "type": "intern",
-   "bgs": [
-    "TEG"
-   ],
-   "cities": [
-    "深圳总部"
-   ],
-   "fid": 752,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "多模态 / 视觉 / 语音",
-   "edu": "硕士",
-   "majors": [
-    "电子 / 通信",
-    "计算机 / 软件"
-   ],
-   "tags": [
-    "ai",
-    "game"
-   ],
-   "url": "https://join.qq.com/post_detail.html?postid=1231829074687944742"
-  },
-  {
    "id": "1231829074687944741",
    "title": "混元多模态-Auto-CoT: 任务复杂度感知的自适应思维链触发与路径控制研究",
    "project": "青云计划-实习生",
@@ -12312,8 +12182,7 @@
    "cities": [
     "深圳总部",
     "北京",
-    "上海",
-    "成都"
+    "上海"
    ],
    "fid": 89,
    "familyId": "4",
@@ -12622,7 +12491,8 @@
    "cities": [
     "深圳总部",
     "北京",
-    "广州"
+    "广州",
+    "成都"
    ],
    "fid": 89,
    "familyId": "4",
@@ -12674,8 +12544,7 @@
     "IEG"
    ],
    "cities": [
-    "深圳总部",
-    "成都"
+    "深圳总部"
    ],
    "fid": 78,
    "familyId": "5",
@@ -18147,32 +18016,6 @@
    "url": "https://join.qq.com/post_detail.html?postid=1277774706287944730"
   },
   {
-   "id": "1277774706287944728",
-   "title": "混元多模态-语音生成大模型研究",
-   "project": "青云计划-应届生",
-   "label": "应届毕业生 青云计划",
-   "type": "campus",
-   "bgs": [
-    "TEG"
-   ],
-   "cities": [
-    "深圳总部"
-   ],
-   "fid": 752,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "多模态 / 视觉 / 语音",
-   "edu": "硕士",
-   "majors": [
-    "电子 / 通信",
-    "计算机 / 软件"
-   ],
-   "tags": [
-    "ai"
-   ],
-   "url": "https://join.qq.com/post_detail.html?postid=1277774706287944728"
-  },
-  {
    "id": "1277774706287944727",
    "title": "混元多模态-3D场景生成算法研究",
    "project": "青云计划-应届生",
@@ -21043,33 +20886,6 @@
     "ai"
    ],
    "url": "https://join.qq.com/post_detail.html?postid=1274481034578500645"
-  },
-  {
-   "id": "1274481034578500638",
-   "title": "混元多模态-统一音频生成大模型研究",
-   "project": "青云计划-应届生",
-   "label": "应届毕业生 青云计划",
-   "type": "campus",
-   "bgs": [
-    "TEG"
-   ],
-   "cities": [
-    "深圳总部"
-   ],
-   "fid": 752,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "多模态 / 视觉 / 语音",
-   "edu": "硕士",
-   "majors": [
-    "电子 / 通信",
-    "计算机 / 软件"
-   ],
-   "tags": [
-    "ai",
-    "game"
-   ],
-   "url": "https://join.qq.com/post_detail.html?postid=1274481034578500638"
   },
   {
    "id": "1274481034578500637",
