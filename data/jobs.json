@@ -1,23 +1,23 @@
 {
  "meta": {
-  "fetched_at": "2026-12-07T22:06:49+08:00",
-  "fetched_at_display": "2026-12-07 22:06",
-  "source_total": 872,
-  "source_count": 872,
-  "kept_count": 872,
-  "intern_count": 510,
-  "campus_count": 362,
-  "ai_count": 535,
-  "game_count": 258,
-  "both_count": 150,
+  "fetched_at": "2026-12-08T23:50:49+08:00",
+  "fetched_at_display": "2026-12-08 23:50",
+  "source_total": 870,
+  "source_count": 870,
+  "kept_count": 870,
+  "intern_count": 509,
+  "campus_count": 361,
+  "ai_count": 534,
+  "game_count": 256,
+  "both_count": 149,
   "dropped_count": 0,
   "merged_duplicates": 0,
   "detail_cache_total": 884,
   "detail_fetched": 2,
   "detail_failed": 0,
   "subfamily_coverage": 0.994,
-  "edu_coverage": 0.681,
-  "major_coverage": 0.759,
+  "edu_coverage": 0.683,
+  "major_coverage": 0.76,
   "families": [
    {
     "name": "AI 研究",
@@ -25,11 +25,11 @@
    },
    {
     "name": "技术",
-    "count": 107
+    "count": 106
    },
    {
     "name": "设计",
-    "count": 53
+    "count": 52
    },
    {
     "name": "职能",
@@ -66,16 +66,16 @@
     "count": 51
    },
    {
-    "name": "算法研究",
-    "count": 42
-   },
-   {
     "name": "软件开发",
     "count": 41
    },
    {
+    "name": "算法研究",
+    "count": 41
+   },
+   {
     "name": "游戏美术",
-    "count": 34
+    "count": 33
    },
    {
     "name": "AI 其他方向",
@@ -195,7 +195,7 @@
    },
    {
     "name": "设计 / 艺术",
-    "count": 122
+    "count": 121
    },
    {
     "name": "人文 / 社科",
@@ -213,15 +213,15 @@
   "projects": {
    "青云计划-实习生": 344,
    "青云计划-应届生": 257,
-   "应届毕业生": 105,
+   "应届毕业生": 104,
    "应届实习": 93,
-   "日常实习": 68,
+   "日常实习": 67,
    "项目实习生": 5
   },
   "cities": [
    {
     "name": "深圳总部",
-    "count": 572
+    "count": 570
    },
    {
     "name": "北京",
@@ -245,7 +245,7 @@
    },
    {
     "name": "中国香港",
-    "count": 8
+    "count": 7
    },
    {
     "name": "西安",
@@ -295,7 +295,7 @@
    },
    {
     "name": "IEG",
-    "count": 254
+    "count": 253
    },
    {
     "name": "CSIG",
@@ -376,30 +376,6 @@
     "game"
    ],
    "url": "https://join.qq.com/post_detail.html?postid=1322246362636704768"
-  },
-  {
-   "id": "1292202515139771392",
-   "title": "AI算法工程",
-   "project": "日常实习",
-   "label": "日常实习",
-   "type": "intern",
-   "bgs": [
-    "IEG"
-   ],
-   "cities": [
-    "深圳总部"
-   ],
-   "fid": 93,
-   "familyId": "2",
-   "family": "技术",
-   "subFamily": "算法研究",
-   "edu": null,
-   "majors": [],
-   "tags": [
-    "ai",
-    "game"
-   ],
-   "url": "https://join.qq.com/post_detail.html?postid=1292202515139771392"
   },
   {
    "id": "1285602630219236352",
@@ -14050,6 +14026,7 @@
    "bgs": [
     "CDG",
     "CSIG",
+    "IEG",
     "PCG",
     "WXG"
    ],
@@ -21795,31 +21772,6 @@
    "url": "https://join.qq.com/post_detail.html?postid=1282032033786619904"
   },
   {
-   "id": "1294711245765017600",
-   "title": "游戏动效设计(UI向)",
-   "project": "应届毕业生",
-   "label": "应届毕业生",
-   "type": "campus",
-   "bgs": [
-    "IEG"
-   ],
-   "cities": [
-    "深圳总部"
-   ],
-   "fid": 85,
-   "familyId": "4",
-   "family": "设计",
-   "subFamily": "游戏美术",
-   "edu": null,
-   "majors": [
-    "设计 / 艺术"
-   ],
-   "tags": [
-    "game"
-   ],
-   "url": "https://join.qq.com/post_detail.html?postid=1294711245765017600"
-  },
-  {
    "id": "1283878533483275264",
    "title": "用户研究",
    "project": "应届毕业生",
@@ -22342,7 +22294,6 @@
     "武汉",
     "杭州",
     "南京",
-    "中国香港",
     "西安",
     "重庆",
     "厦门"
