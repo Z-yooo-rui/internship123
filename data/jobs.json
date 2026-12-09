@@ -1,11 +1,11 @@
 {
  "meta": {
-  "fetched_at": "2026-12-08T23:50:49+08:00",
-  "fetched_at_display": "2026-12-08 23:50",
-  "source_total": 870,
-  "source_count": 870,
-  "kept_count": 870,
-  "intern_count": 509,
+  "fetched_at": "2026-12-09T23:24:52+08:00",
+  "fetched_at_display": "2026-12-09 23:24",
+  "source_total": 867,
+  "source_count": 867,
+  "kept_count": 867,
+  "intern_count": 506,
   "campus_count": 361,
   "ai_count": 534,
   "game_count": 256,
@@ -16,12 +16,12 @@
   "detail_fetched": 2,
   "detail_failed": 0,
   "subfamily_coverage": 0.994,
-  "edu_coverage": 0.683,
-  "major_coverage": 0.76,
+  "edu_coverage": 0.682,
+  "major_coverage": 0.759,
   "families": [
    {
     "name": "AI 研究",
-    "count": 596
+    "count": 593
    },
    {
     "name": "技术",
@@ -79,7 +79,7 @@
    },
    {
     "name": "AI 其他方向",
-    "count": 32
+    "count": 29
    },
    {
     "name": "平面交互",
@@ -173,7 +173,7 @@
    },
    {
     "name": "硕士",
-    "count": 462
+    "count": 459
    },
    {
     "name": "博士",
@@ -183,15 +183,15 @@
   "majors": [
    {
     "name": "计算机 / 软件",
-    "count": 575
+    "count": 572
    },
    {
     "name": "电子 / 通信",
-    "count": 263
+    "count": 260
    },
    {
     "name": "数理 / 统计",
-    "count": 240
+    "count": 237
    },
    {
     "name": "设计 / 艺术",
@@ -211,7 +211,7 @@
    }
   ],
   "projects": {
-   "青云计划-实习生": 344,
+   "青云计划-实习生": 341,
    "青云计划-应届生": 257,
    "应届毕业生": 104,
    "应届实习": 93,
@@ -221,7 +221,7 @@
   "cities": [
    {
     "name": "深圳总部",
-    "count": 570
+    "count": 567
    },
    {
     "name": "北京",
@@ -299,7 +299,7 @@
    },
    {
     "name": "CSIG",
-    "count": 227
+    "count": 224
    },
    {
     "name": "WXG",
@@ -307,7 +307,7 @@
    },
    {
     "name": "PCG",
-    "count": 106
+    "count": 107
    },
    {
     "name": "CDG",
@@ -5813,81 +5813,6 @@
     "ai"
    ],
    "url": "https://join.qq.com/post_detail.html?postid=1231829074692139090"
-  },
-  {
-   "id": "1231829074692139083",
-   "title": "量子计算软硬件系统实现",
-   "project": "青云计划-实习生",
-   "label": "实习生 青云计划",
-   "type": "intern",
-   "bgs": [
-    "CSIG"
-   ],
-   "cities": [
-    "深圳总部"
-   ],
-   "fid": 757,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "AI 其他方向",
-   "edu": "硕士",
-   "majors": [
-    "数理 / 统计",
-    "电子 / 通信",
-    "计算机 / 软件"
-   ],
-   "tags": [],
-   "url": "https://join.qq.com/post_detail.html?postid=1231829074692139083"
-  },
-  {
-   "id": "1231829074692139082",
-   "title": "量子电路优化研究",
-   "project": "青云计划-实习生",
-   "label": "实习生 青云计划",
-   "type": "intern",
-   "bgs": [
-    "CSIG"
-   ],
-   "cities": [
-    "深圳总部"
-   ],
-   "fid": 757,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "AI 其他方向",
-   "edu": "硕士",
-   "majors": [
-    "数理 / 统计",
-    "电子 / 通信",
-    "计算机 / 软件"
-   ],
-   "tags": [],
-   "url": "https://join.qq.com/post_detail.html?postid=1231829074692139082"
-  },
-  {
-   "id": "1231829074692139081",
-   "title": "量子神经网络设计与性质研究",
-   "project": "青云计划-实习生",
-   "label": "实习生 青云计划",
-   "type": "intern",
-   "bgs": [
-    "CSIG"
-   ],
-   "cities": [
-    "深圳总部"
-   ],
-   "fid": 757,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "AI 其他方向",
-   "edu": "硕士",
-   "majors": [
-    "数理 / 统计",
-    "电子 / 通信",
-    "计算机 / 软件"
-   ],
-   "tags": [],
-   "url": "https://join.qq.com/post_detail.html?postid=1231829074692139081"
   },
   {
    "id": "1231829074692139080",
@@ -11513,6 +11438,7 @@
     "CDG",
     "CSIG",
     "IEG",
+    "PCG",
     "TEG"
    ],
    "cities": [
