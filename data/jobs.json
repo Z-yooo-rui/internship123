@@ -1,27 +1,27 @@
 {
  "meta": {
-  "fetched_at": "2026-12-15T01:56:55+08:00",
-  "fetched_at_display": "2026-12-15 01:56",
-  "source_total": 866,
-  "source_count": 866,
-  "kept_count": 866,
-  "intern_count": 505,
+  "fetched_at": "2026-12-17T02:18:36+08:00",
+  "fetched_at_display": "2026-12-17 02:18",
+  "source_total": 874,
+  "source_count": 874,
+  "kept_count": 874,
+  "intern_count": 513,
   "campus_count": 361,
-  "ai_count": 534,
-  "game_count": 256,
-  "both_count": 149,
+  "ai_count": 539,
+  "game_count": 255,
+  "both_count": 148,
   "dropped_count": 0,
   "merged_duplicates": 0,
-  "detail_cache_total": 884,
-  "detail_fetched": 2,
+  "detail_cache_total": 893,
+  "detail_fetched": 11,
   "detail_failed": 0,
   "subfamily_coverage": 0.994,
-  "edu_coverage": 0.682,
-  "major_coverage": 0.759,
+  "edu_coverage": 0.681,
+  "major_coverage": 0.757,
   "families": [
    {
     "name": "AI 研究",
-    "count": 593
+    "count": 601
    },
    {
     "name": "技术",
@@ -47,19 +47,19 @@
   "subFamilies": [
    {
     "name": "多模态 / 视觉 / 语音",
-    "count": 218
+    "count": 217
    },
    {
     "name": "智能体 / 强化学习",
     "count": 106
    },
    {
-    "name": "大语言模型 / NLP",
-    "count": 90
+    "name": "AI 基础设施 / 系统与安全",
+    "count": 92
    },
    {
-    "name": "AI 基础设施 / 系统与安全",
-    "count": 83
+    "name": "大语言模型 / NLP",
+    "count": 90
    },
    {
     "name": "搜索 / 推荐 / 模型应用",
@@ -173,7 +173,7 @@
    },
    {
     "name": "硕士",
-    "count": 459
+    "count": 463
    },
    {
     "name": "博士",
@@ -183,15 +183,15 @@
   "majors": [
    {
     "name": "计算机 / 软件",
-    "count": 572
+    "count": 577
    },
    {
     "name": "电子 / 通信",
-    "count": 260
+    "count": 265
    },
    {
     "name": "数理 / 统计",
-    "count": 236
+    "count": 237
    },
    {
     "name": "设计 / 艺术",
@@ -211,7 +211,7 @@
    }
   ],
   "projects": {
-   "青云计划-实习生": 341,
+   "青云计划-实习生": 349,
    "青云计划-应届生": 257,
    "应届毕业生": 104,
    "应届实习": 92,
@@ -221,19 +221,19 @@
   "cities": [
    {
     "name": "深圳总部",
-    "count": 566
+    "count": 568
    },
    {
     "name": "北京",
-    "count": 414
+    "count": 412
    },
    {
     "name": "上海",
-    "count": 255
+    "count": 258
    },
    {
     "name": "广州",
-    "count": 145
+    "count": 143
    },
    {
     "name": "成都",
@@ -241,7 +241,7 @@
    },
    {
     "name": "杭州",
-    "count": 53
+    "count": 52
    },
    {
     "name": "中国香港",
@@ -291,11 +291,11 @@
   "bgs": [
    {
     "name": "TEG",
-    "count": 286
+    "count": 295
    },
    {
     "name": "IEG",
-    "count": 253
+    "count": 252
    },
    {
     "name": "CSIG",
@@ -311,7 +311,7 @@
    },
    {
     "name": "CDG",
-    "count": 104
+    "count": 103
    },
    {
     "name": "S1",
@@ -2181,6 +2181,240 @@
    "url": "https://join.qq.com/post_detail.html?postid=-2"
   },
   {
+   "id": "1330596264387371016",
+   "title": "混元-面向前沿大模型的数据压缩技术及微架构设计研究",
+   "project": "青云计划-实习生",
+   "label": "实习生 青云计划",
+   "type": "intern",
+   "bgs": [
+    "TEG"
+   ],
+   "cities": [
+    "深圳总部",
+    "北京"
+   ],
+   "fid": 755,
+   "familyId": "7",
+   "family": "AI 研究",
+   "subFamily": "AI 基础设施 / 系统与安全",
+   "edu": "硕士",
+   "majors": [
+    "数理 / 统计",
+    "电子 / 通信",
+    "计算机 / 软件"
+   ],
+   "tags": [
+    "ai"
+   ],
+   "url": "https://join.qq.com/post_detail.html?postid=1330596264387371016"
+  },
+  {
+   "id": "1330596264387371015",
+   "title": "混元-大规模资源调度技术研究",
+   "project": "青云计划-实习生",
+   "label": "实习生 青云计划",
+   "type": "intern",
+   "bgs": [
+    "TEG"
+   ],
+   "cities": [
+    "深圳总部",
+    "北京",
+    "上海"
+   ],
+   "fid": 755,
+   "familyId": "7",
+   "family": "AI 研究",
+   "subFamily": "AI 基础设施 / 系统与安全",
+   "edu": null,
+   "majors": [],
+   "tags": [],
+   "url": "https://join.qq.com/post_detail.html?postid=1330596264387371015"
+  },
+  {
+   "id": "1330596264387371014",
+   "title": "混元-算力统一运行时技术的研究",
+   "project": "青云计划-实习生",
+   "label": "实习生 青云计划",
+   "type": "intern",
+   "bgs": [
+    "TEG"
+   ],
+   "cities": [
+    "深圳总部",
+    "北京",
+    "上海"
+   ],
+   "fid": 755,
+   "familyId": "7",
+   "family": "AI 研究",
+   "subFamily": "AI 基础设施 / 系统与安全",
+   "edu": null,
+   "majors": [],
+   "tags": [],
+   "url": "https://join.qq.com/post_detail.html?postid=1330596264387371014"
+  },
+  {
+   "id": "1330596264387371013",
+   "title": "混元-LLM 大规模强化学习Rollout性能优化和稳定性研究",
+   "project": "青云计划-实习生",
+   "label": "实习生 青云计划",
+   "type": "intern",
+   "bgs": [
+    "TEG"
+   ],
+   "cities": [
+    "深圳总部",
+    "北京",
+    "上海"
+   ],
+   "fid": 755,
+   "familyId": "7",
+   "family": "AI 研究",
+   "subFamily": "AI 基础设施 / 系统与安全",
+   "edu": "硕士",
+   "majors": [
+    "电子 / 通信",
+    "计算机 / 软件"
+   ],
+   "tags": [
+    "ai"
+   ],
+   "url": "https://join.qq.com/post_detail.html?postid=1330596264387371013"
+  },
+  {
+   "id": "1330596264387371012",
+   "title": "混元-面向 AI 基础设施的自主优化与验证智能体研究",
+   "project": "青云计划-实习生",
+   "label": "实习生 青云计划",
+   "type": "intern",
+   "bgs": [
+    "TEG"
+   ],
+   "cities": [
+    "深圳总部",
+    "北京",
+    "上海"
+   ],
+   "fid": 755,
+   "familyId": "7",
+   "family": "AI 研究",
+   "subFamily": "AI 基础设施 / 系统与安全",
+   "edu": null,
+   "majors": [],
+   "tags": [
+    "ai"
+   ],
+   "url": "https://join.qq.com/post_detail.html?postid=1330596264387371012"
+  },
+  {
+   "id": "1330596264387371011",
+   "title": "混元-面向GPU的训练/推理数据IO加速与预热技术研究",
+   "project": "青云计划-实习生",
+   "label": "实习生 青云计划",
+   "type": "intern",
+   "bgs": [
+    "TEG"
+   ],
+   "cities": [
+    "深圳总部",
+    "北京",
+    "上海"
+   ],
+   "fid": 755,
+   "familyId": "7",
+   "family": "AI 研究",
+   "subFamily": "AI 基础设施 / 系统与安全",
+   "edu": "硕士",
+   "majors": [
+    "电子 / 通信",
+    "计算机 / 软件"
+   ],
+   "tags": [],
+   "url": "https://join.qq.com/post_detail.html?postid=1330596264387371011"
+  },
+  {
+   "id": "1330596264387371010",
+   "title": "混元-异构推理框架、算子开发和端到端性能优化",
+   "project": "青云计划-实习生",
+   "label": "实习生 青云计划",
+   "type": "intern",
+   "bgs": [
+    "TEG"
+   ],
+   "cities": [
+    "深圳总部",
+    "北京",
+    "上海"
+   ],
+   "fid": 755,
+   "familyId": "7",
+   "family": "AI 研究",
+   "subFamily": "AI 基础设施 / 系统与安全",
+   "edu": null,
+   "majors": [],
+   "tags": [
+    "ai"
+   ],
+   "url": "https://join.qq.com/post_detail.html?postid=1330596264387371010"
+  },
+  {
+   "id": "1330596264387371009",
+   "title": "混元- LLM高性能推理框架调度、KV Cache存储传输及高性能算子优化研究",
+   "project": "青云计划-实习生",
+   "label": "实习生 青云计划",
+   "type": "intern",
+   "bgs": [
+    "TEG"
+   ],
+   "cities": [
+    "深圳总部",
+    "北京",
+    "上海"
+   ],
+   "fid": 755,
+   "familyId": "7",
+   "family": "AI 研究",
+   "subFamily": "AI 基础设施 / 系统与安全",
+   "edu": "硕士",
+   "majors": [
+    "电子 / 通信",
+    "计算机 / 软件"
+   ],
+   "tags": [
+    "ai"
+   ],
+   "url": "https://join.qq.com/post_detail.html?postid=1330596264387371009"
+  },
+  {
+   "id": "1330596264387371008",
+   "title": "混元-多模态理解与生成模型压缩算法(量化、投机采样、稀疏化)研究",
+   "project": "青云计划-实习生",
+   "label": "实习生 青云计划",
+   "type": "intern",
+   "bgs": [
+    "TEG"
+   ],
+   "cities": [
+    "深圳总部",
+    "北京",
+    "上海"
+   ],
+   "fid": 755,
+   "familyId": "7",
+   "family": "AI 研究",
+   "subFamily": "AI 基础设施 / 系统与安全",
+   "edu": null,
+   "majors": [
+    "电子 / 通信",
+    "计算机 / 软件"
+   ],
+   "tags": [
+    "ai"
+   ],
+   "url": "https://join.qq.com/post_detail.html?postid=1330596264387371008"
+  },
+  {
    "id": "1325579286199098368",
    "title": "WorkBuddy—基于经验数据训练提升大模型Agent能力研究",
    "project": "青云计划-实习生",
@@ -3538,8 +3772,6 @@
     "WXG"
    ],
    "cities": [
-    "深圳总部",
-    "北京",
     "广州"
    ],
    "fid": 754,
@@ -3721,8 +3953,7 @@
     "TEG"
    ],
    "cities": [
-    "北京",
-    "上海"
+    "深圳总部"
    ],
    "fid": 755,
    "familyId": "7",
@@ -4955,30 +5186,6 @@
     "game"
    ],
    "url": "https://join.qq.com/post_detail.html?postid=1231829074692139129"
-  },
-  {
-   "id": "1231829074692139128",
-   "title": "和人类以语言沟通的智能NPC",
-   "project": "青云计划-实习生",
-   "label": "实习生 青云计划",
-   "type": "intern",
-   "bgs": [
-    "IEG"
-   ],
-   "cities": [
-    "深圳总部"
-   ],
-   "fid": 752,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "多模态 / 视觉 / 语音",
-   "edu": null,
-   "majors": [],
-   "tags": [
-    "ai",
-    "game"
-   ],
-   "url": "https://join.qq.com/post_detail.html?postid=1231829074692139128"
   },
   {
    "id": "1231829074692139127",
@@ -6934,7 +7141,6 @@
     "WXG"
    ],
    "cities": [
-    "北京",
     "广州"
    ],
    "fid": 754,
@@ -6962,7 +7168,6 @@
     "WXG"
    ],
    "cities": [
-    "深圳总部",
     "广州"
    ],
    "fid": 754,
@@ -7038,7 +7243,6 @@
     "WXG"
    ],
    "cities": [
-    "深圳总部",
     "广州"
    ],
    "fid": 754,
@@ -7117,7 +7321,6 @@
     "WXG"
    ],
    "cities": [
-    "北京",
     "广州"
    ],
    "fid": 752,
@@ -7145,7 +7348,6 @@
     "WXG"
    ],
    "cities": [
-    "北京",
     "广州"
    ],
    "fid": 752,
@@ -7173,8 +7375,7 @@
     "WXG"
    ],
    "cities": [
-    "深圳总部",
-    "北京"
+    "深圳总部"
    ],
    "fid": 752,
    "familyId": "7",
@@ -7201,8 +7402,7 @@
     "WXG"
    ],
    "cities": [
-    "深圳总部",
-    "北京"
+    "深圳总部"
    ],
    "fid": 752,
    "familyId": "7",
@@ -7227,8 +7427,7 @@
     "WXG"
    ],
    "cities": [
-    "深圳总部",
-    "北京"
+    "深圳总部"
    ],
    "fid": 752,
    "familyId": "7",
@@ -7253,8 +7452,7 @@
     "WXG"
    ],
    "cities": [
-    "深圳总部",
-    "北京"
+    "深圳总部"
    ],
    "fid": 752,
    "familyId": "7",
@@ -7281,8 +7479,7 @@
     "WXG"
    ],
    "cities": [
-    "深圳总部",
-    "北京"
+    "深圳总部"
    ],
    "fid": 753,
    "familyId": "7",
@@ -7388,9 +7585,7 @@
     "WXG"
    ],
    "cities": [
-    "深圳总部",
-    "北京",
-    "上海"
+    "北京"
    ],
    "fid": 751,
    "familyId": "7",
@@ -7411,9 +7606,7 @@
     "WXG"
    ],
    "cities": [
-    "深圳总部",
-    "北京",
-    "上海"
+    "北京"
    ],
    "fid": 752,
    "familyId": "7",
@@ -7436,9 +7629,7 @@
     "WXG"
    ],
    "cities": [
-    "深圳总部",
-    "北京",
-    "上海"
+    "北京"
    ],
    "fid": 751,
    "familyId": "7",
@@ -7533,8 +7724,7 @@
     "WXG"
    ],
    "cities": [
-    "北京",
-    "广州"
+    "北京"
    ],
    "fid": 751,
    "familyId": "7",
@@ -9269,6 +9459,7 @@
     "TEG"
    ],
    "cities": [
+    "深圳总部",
     "北京",
     "上海"
    ],
@@ -9296,8 +9487,7 @@
     "TEG"
    ],
    "cities": [
-    "北京",
-    "上海"
+    "深圳总部"
    ],
    "fid": 755,
    "familyId": "7",
@@ -9323,6 +9513,7 @@
     "TEG"
    ],
    "cities": [
+    "深圳总部",
     "北京",
     "上海"
    ],
@@ -9350,6 +9541,7 @@
     "TEG"
    ],
    "cities": [
+    "深圳总部",
     "北京",
     "上海"
    ],
@@ -9377,6 +9569,7 @@
     "TEG"
    ],
    "cities": [
+    "深圳总部",
     "北京",
     "上海"
    ],
@@ -10649,7 +10842,6 @@
     "PCG"
    ],
    "cities": [
-    "深圳总部",
     "北京"
    ],
    "fid": 753,
@@ -10671,7 +10863,6 @@
     "PCG"
    ],
    "cities": [
-    "深圳总部",
     "北京"
    ],
    "fid": 751,
@@ -10695,7 +10886,6 @@
     "PCG"
    ],
    "cities": [
-    "深圳总部",
     "北京"
    ],
    "fid": 752,
@@ -10720,7 +10910,6 @@
     "PCG"
    ],
    "cities": [
-    "深圳总部",
     "北京"
    ],
    "fid": 753,
@@ -10744,7 +10933,6 @@
     "PCG"
    ],
    "cities": [
-    "深圳总部",
     "北京"
    ],
    "fid": 752,
@@ -10768,7 +10956,6 @@
     "PCG"
    ],
    "cities": [
-    "深圳总部",
     "北京"
    ],
    "fid": 752,
@@ -12800,14 +12987,12 @@
    "type": "intern",
    "bgs": [
     "CSIG",
-    "PCG",
-    "WXG"
+    "PCG"
    ],
    "cities": [
     "深圳总部",
     "北京",
-    "上海",
-    "广州"
+    "上海"
    ],
    "fid": 78,
    "familyId": "5",
@@ -14671,7 +14856,8 @@
    "label": "应届毕业生",
    "type": "campus",
    "bgs": [
-    "IEG"
+    "IEG",
+    "WXG"
    ],
    "cities": [
     "深圳总部",
@@ -21401,8 +21587,7 @@
     "深圳总部",
     "北京",
     "上海",
-    "成都",
-    "杭州"
+    "成都"
    ],
    "fid": 94,
    "familyId": "3",
@@ -22000,7 +22185,6 @@
    "label": "应届毕业生",
    "type": "campus",
    "bgs": [
-    "CDG",
     "CSIG",
     "IEG",
     "PCG"
