@@ -1,13 +1,13 @@
 {
  "meta": {
-  "fetched_at": "2026-12-17T02:18:36+08:00",
-  "fetched_at_display": "2026-12-17 02:18",
-  "source_total": 874,
-  "source_count": 874,
-  "kept_count": 874,
-  "intern_count": 513,
+  "fetched_at": "2026-12-17T14:31:30+08:00",
+  "fetched_at_display": "2026-12-17 14:31",
+  "source_total": 869,
+  "source_count": 869,
+  "kept_count": 869,
+  "intern_count": 508,
   "campus_count": 361,
-  "ai_count": 539,
+  "ai_count": 536,
   "game_count": 255,
   "both_count": 148,
   "dropped_count": 0,
@@ -16,12 +16,12 @@
   "detail_fetched": 11,
   "detail_failed": 0,
   "subfamily_coverage": 0.994,
-  "edu_coverage": 0.681,
-  "major_coverage": 0.757,
+  "edu_coverage": 0.682,
+  "major_coverage": 0.758,
   "families": [
    {
     "name": "AI 研究",
-    "count": 601
+    "count": 596
    },
    {
     "name": "技术",
@@ -54,12 +54,12 @@
     "count": 106
    },
    {
-    "name": "AI 基础设施 / 系统与安全",
-    "count": 92
-   },
-   {
     "name": "大语言模型 / NLP",
     "count": 90
+   },
+   {
+    "name": "AI 基础设施 / 系统与安全",
+    "count": 89
    },
    {
     "name": "搜索 / 推荐 / 模型应用",
@@ -79,7 +79,7 @@
    },
    {
     "name": "AI 其他方向",
-    "count": 29
+    "count": 27
    },
    {
     "name": "平面交互",
@@ -173,7 +173,7 @@
    },
    {
     "name": "硕士",
-    "count": 463
+    "count": 461
    },
    {
     "name": "博士",
@@ -183,15 +183,15 @@
   "majors": [
    {
     "name": "计算机 / 软件",
-    "count": 577
+    "count": 574
    },
    {
     "name": "电子 / 通信",
-    "count": 265
+    "count": 262
    },
    {
     "name": "数理 / 统计",
-    "count": 237
+    "count": 236
    },
    {
     "name": "设计 / 艺术",
@@ -211,7 +211,7 @@
    }
   ],
   "projects": {
-   "青云计划-实习生": 349,
+   "青云计划-实习生": 344,
    "青云计划-应届生": 257,
    "应届毕业生": 104,
    "应届实习": 92,
@@ -221,7 +221,7 @@
   "cities": [
    {
     "name": "深圳总部",
-    "count": 568
+    "count": 563
    },
    {
     "name": "北京",
@@ -237,7 +237,7 @@
    },
    {
     "name": "成都",
-    "count": 55
+    "count": 54
    },
    {
     "name": "杭州",
@@ -291,7 +291,7 @@
   "bgs": [
    {
     "name": "TEG",
-    "count": 295
+    "count": 290
    },
    {
     "name": "IEG",
@@ -311,7 +311,7 @@
    },
    {
     "name": "CDG",
-    "count": 103
+    "count": 104
    },
    {
     "name": "S1",
@@ -3942,32 +3942,6 @@
     "game"
    ],
    "url": "https://join.qq.com/post_detail.html?postid=1236099085644457984"
-  },
-  {
-   "id": "1235017891590830080",
-   "title": "混元-多模态理解与生成模型压缩算法(蒸馏、量化、投机采样、稀疏化)研究",
-   "project": "青云计划-实习生",
-   "label": "实习生 青云计划",
-   "type": "intern",
-   "bgs": [
-    "TEG"
-   ],
-   "cities": [
-    "深圳总部"
-   ],
-   "fid": 755,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "AI 基础设施 / 系统与安全",
-   "edu": null,
-   "majors": [
-    "电子 / 通信",
-    "计算机 / 软件"
-   ],
-   "tags": [
-    "ai"
-   ],
-   "url": "https://join.qq.com/post_detail.html?postid=1235017891590830080"
   },
   {
    "id": "1233535296004810752",
@@ -9184,33 +9158,6 @@
    "url": "https://join.qq.com/post_detail.html?postid=1231829074687944787"
   },
   {
-   "id": "1231829074687944786",
-   "title": "面向前沿大模型的数据压缩技术及微架构设计研究",
-   "project": "青云计划-实习生",
-   "label": "实习生 青云计划",
-   "type": "intern",
-   "bgs": [
-    "TEG"
-   ],
-   "cities": [
-    "深圳总部"
-   ],
-   "fid": 755,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "AI 基础设施 / 系统与安全",
-   "edu": "硕士",
-   "majors": [
-    "数理 / 统计",
-    "电子 / 通信",
-    "计算机 / 软件"
-   ],
-   "tags": [
-    "ai"
-   ],
-   "url": "https://join.qq.com/post_detail.html?postid=1231829074687944786"
-  },
-  {
    "id": "1231829074687944785",
    "title": "面向前沿大模型的异构计算芯片架构研究与评估体系构建",
    "project": "青云计划-实习生",
@@ -9334,48 +9281,6 @@
    "url": "https://join.qq.com/post_detail.html?postid=1231829074687944781"
   },
   {
-   "id": "1231829074687944780",
-   "title": "大规模资源调度技术研究",
-   "project": "青云计划-实习生",
-   "label": "实习生 青云计划",
-   "type": "intern",
-   "bgs": [
-    "TEG"
-   ],
-   "cities": [
-    "深圳总部"
-   ],
-   "fid": 757,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "AI 其他方向",
-   "edu": null,
-   "majors": [],
-   "tags": [],
-   "url": "https://join.qq.com/post_detail.html?postid=1231829074687944780"
-  },
-  {
-   "id": "1231829074687944779",
-   "title": "算力统一运行时技术的研究",
-   "project": "青云计划-实习生",
-   "label": "实习生 青云计划",
-   "type": "intern",
-   "bgs": [
-    "TEG"
-   ],
-   "cities": [
-    "深圳总部"
-   ],
-   "fid": 757,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "AI 其他方向",
-   "edu": null,
-   "majors": [],
-   "tags": [],
-   "url": "https://join.qq.com/post_detail.html?postid=1231829074687944779"
-  },
-  {
    "id": "1231829074687944778",
    "title": "基于大语言模型的搜广推特征自动挖掘与增强研究",
    "project": "青云计划-实习生",
@@ -9476,32 +9381,6 @@
     "ai"
    ],
    "url": "https://join.qq.com/post_detail.html?postid=1231829074687944775"
-  },
-  {
-   "id": "1231829074687944774",
-   "title": "混元- LLM高性能推理框架调度及高性能算子优化研究",
-   "project": "青云计划-实习生",
-   "label": "实习生 青云计划",
-   "type": "intern",
-   "bgs": [
-    "TEG"
-   ],
-   "cities": [
-    "深圳总部"
-   ],
-   "fid": 755,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "AI 基础设施 / 系统与安全",
-   "edu": "硕士",
-   "majors": [
-    "电子 / 通信",
-    "计算机 / 软件"
-   ],
-   "tags": [
-    "ai"
-   ],
-   "url": "https://join.qq.com/post_detail.html?postid=1231829074687944774"
   },
   {
    "id": "1231829074687944773",
@@ -11197,8 +11076,7 @@
    ],
    "cities": [
     "深圳总部",
-    "北京",
-    "成都"
+    "北京"
    ],
    "fid": 83,
    "familyId": "3",
@@ -14788,6 +14666,7 @@
    "label": "应届毕业生",
    "type": "campus",
    "bgs": [
+    "CDG",
     "CSIG",
     "IEG",
     "PCG",
