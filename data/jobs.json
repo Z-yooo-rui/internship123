@@ -1,19 +1,19 @@
 {
  "meta": {
-  "fetched_at": "2026-12-17T14:31:30+08:00",
-  "fetched_at_display": "2026-12-17 14:31",
-  "source_total": 869,
-  "source_count": 869,
-  "kept_count": 869,
+  "fetched_at": "2026-12-18T17:59:31+08:00",
+  "fetched_at_display": "2026-12-18 17:59",
+  "source_total": 868,
+  "source_count": 868,
+  "kept_count": 868,
   "intern_count": 508,
-  "campus_count": 361,
-  "ai_count": 536,
+  "campus_count": 360,
+  "ai_count": 535,
   "game_count": 255,
   "both_count": 148,
   "dropped_count": 0,
   "merged_duplicates": 0,
-  "detail_cache_total": 893,
-  "detail_fetched": 11,
+  "detail_cache_total": 894,
+  "detail_fetched": 12,
   "detail_failed": 0,
   "subfamily_coverage": 0.994,
   "edu_coverage": 0.682,
@@ -21,7 +21,7 @@
   "families": [
    {
     "name": "AI 研究",
-    "count": 596
+    "count": 595
    },
    {
     "name": "技术",
@@ -47,7 +47,7 @@
   "subFamilies": [
    {
     "name": "多模态 / 视觉 / 语音",
-    "count": 217
+    "count": 218
    },
    {
     "name": "智能体 / 强化学习",
@@ -59,7 +59,7 @@
    },
    {
     "name": "AI 基础设施 / 系统与安全",
-    "count": 89
+    "count": 87
    },
    {
     "name": "搜索 / 推荐 / 模型应用",
@@ -173,7 +173,7 @@
    },
    {
     "name": "硕士",
-    "count": 461
+    "count": 460
    },
    {
     "name": "博士",
@@ -183,11 +183,11 @@
   "majors": [
    {
     "name": "计算机 / 软件",
-    "count": 574
+    "count": 573
    },
    {
     "name": "电子 / 通信",
-    "count": 262
+    "count": 261
    },
    {
     "name": "数理 / 统计",
@@ -212,7 +212,7 @@
   ],
   "projects": {
    "青云计划-实习生": 344,
-   "青云计划-应届生": 257,
+   "青云计划-应届生": 256,
    "应届毕业生": 104,
    "应届实习": 92,
    "日常实习": 67,
@@ -225,7 +225,7 @@
    },
    {
     "name": "北京",
-    "count": 412
+    "count": 410
    },
    {
     "name": "上海",
@@ -233,11 +233,11 @@
    },
    {
     "name": "广州",
-    "count": 143
+    "count": 144
    },
    {
     "name": "成都",
-    "count": 54
+    "count": 55
    },
    {
     "name": "杭州",
@@ -291,7 +291,7 @@
   "bgs": [
    {
     "name": "TEG",
-    "count": 290
+    "count": 288
    },
    {
     "name": "IEG",
@@ -303,7 +303,7 @@
    },
    {
     "name": "WXG",
-    "count": 201
+    "count": 203
    },
    {
     "name": "PCG",
@@ -14300,13 +14300,15 @@
     "CSIG",
     "IEG",
     "PCG",
-    "TEG"
+    "TEG",
+    "WXG"
    ],
    "cities": [
     "深圳总部",
     "北京",
     "上海",
-    "广州"
+    "广州",
+    "成都"
    ],
    "fid": 75,
    "familyId": "2",
@@ -14756,6 +14758,29 @@
     "game"
    ],
    "url": "https://join.qq.com/post_detail.html?postid=1282032034373805056"
+  },
+  {
+   "id": "1331293544987829248",
+   "title": "微信视频号图像后训练与优化算法研究",
+   "project": "青云计划-应届生",
+   "label": "应届毕业生 青云计划",
+   "type": "campus",
+   "bgs": [
+    "WXG"
+   ],
+   "cities": [
+    "广州"
+   ],
+   "fid": 752,
+   "familyId": "7",
+   "family": "AI 研究",
+   "subFamily": "多模态 / 视觉 / 语音",
+   "edu": null,
+   "majors": [],
+   "tags": [
+    "ai"
+   ],
+   "url": "https://join.qq.com/post_detail.html?postid=1331293544987829248"
   },
   {
    "id": "1323269414631726080",
@@ -18374,29 +18399,6 @@
    "url": "https://join.qq.com/post_detail.html?postid=1277774706287944712"
   },
   {
-   "id": "1277774706287944710",
-   "title": "腾讯混元-LLM异构卡统一推理框架、算子精度和性能调优和统一图编译优化",
-   "project": "青云计划-应届生",
-   "label": "应届毕业生 青云计划",
-   "type": "campus",
-   "bgs": [
-    "TEG"
-   ],
-   "cities": [
-    "北京"
-   ],
-   "fid": 755,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "AI 基础设施 / 系统与安全",
-   "edu": null,
-   "majors": [],
-   "tags": [
-    "ai"
-   ],
-   "url": "https://join.qq.com/post_detail.html?postid=1277774706287944710"
-  },
-  {
    "id": "1277774706287944709",
    "title": "AI芯片AI-infra训推优化研究",
    "project": "青云计划-应届生",
@@ -20569,32 +20571,6 @@
     "ai"
    ],
    "url": "https://join.qq.com/post_detail.html?postid=1274481034578500664"
-  },
-  {
-   "id": "1274481034578500663",
-   "title": "混元- LLM高性能推理框架调度及高性能算子优化研究",
-   "project": "青云计划-应届生",
-   "label": "应届毕业生 青云计划",
-   "type": "campus",
-   "bgs": [
-    "TEG"
-   ],
-   "cities": [
-    "北京"
-   ],
-   "fid": 755,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "AI 基础设施 / 系统与安全",
-   "edu": "硕士",
-   "majors": [
-    "电子 / 通信",
-    "计算机 / 软件"
-   ],
-   "tags": [
-    "ai"
-   ],
-   "url": "https://join.qq.com/post_detail.html?postid=1274481034578500663"
   },
   {
    "id": "1274481034578500662",
