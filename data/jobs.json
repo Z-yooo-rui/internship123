@@ -1,13 +1,13 @@
 {
  "meta": {
-  "fetched_at": "2026-12-18T17:59:31+08:00",
-  "fetched_at_display": "2026-12-18 17:59",
-  "source_total": 868,
-  "source_count": 868,
-  "kept_count": 868,
-  "intern_count": 508,
-  "campus_count": 360,
-  "ai_count": 535,
+  "fetched_at": "2026-12-21T17:35:19+08:00",
+  "fetched_at_display": "2026-12-21 17:35",
+  "source_total": 866,
+  "source_count": 866,
+  "kept_count": 866,
+  "intern_count": 507,
+  "campus_count": 359,
+  "ai_count": 533,
   "game_count": 255,
   "both_count": 148,
   "dropped_count": 0,
@@ -16,12 +16,12 @@
   "detail_fetched": 12,
   "detail_failed": 0,
   "subfamily_coverage": 0.994,
-  "edu_coverage": 0.682,
+  "edu_coverage": 0.681,
   "major_coverage": 0.758,
   "families": [
    {
     "name": "AI 研究",
-    "count": 595
+    "count": 593
    },
    {
     "name": "技术",
@@ -47,7 +47,7 @@
   "subFamilies": [
    {
     "name": "多模态 / 视觉 / 语音",
-    "count": 218
+    "count": 216
    },
    {
     "name": "智能体 / 强化学习",
@@ -173,7 +173,7 @@
    },
    {
     "name": "硕士",
-    "count": 460
+    "count": 458
    },
    {
     "name": "博士",
@@ -183,11 +183,11 @@
   "majors": [
    {
     "name": "计算机 / 软件",
-    "count": 573
+    "count": 571
    },
    {
     "name": "电子 / 通信",
-    "count": 261
+    "count": 259
    },
    {
     "name": "数理 / 统计",
@@ -211,8 +211,8 @@
    }
   ],
   "projects": {
-   "青云计划-实习生": 344,
-   "青云计划-应届生": 256,
+   "青云计划-实习生": 343,
+   "青云计划-应届生": 255,
    "应届毕业生": 104,
    "应届实习": 92,
    "日常实习": 67,
@@ -225,7 +225,7 @@
    },
    {
     "name": "北京",
-    "count": 410
+    "count": 408
    },
    {
     "name": "上海",
@@ -245,7 +245,7 @@
    },
    {
     "name": "中国香港",
-    "count": 7
+    "count": 6
    },
    {
     "name": "西安",
@@ -291,11 +291,11 @@
   "bgs": [
    {
     "name": "TEG",
-    "count": 288
+    "count": 286
    },
    {
     "name": "IEG",
-    "count": 252
+    "count": 251
    },
    {
     "name": "CSIG",
@@ -10030,32 +10030,6 @@
    "url": "https://join.qq.com/post_detail.html?postid=1231829074687944741"
   },
   {
-   "id": "1231829074687944740",
-   "title": "混元多模态-多模态交互大模型的Model Merge",
-   "project": "青云计划-实习生",
-   "label": "实习生 青云计划",
-   "type": "intern",
-   "bgs": [
-    "TEG"
-   ],
-   "cities": [
-    "北京"
-   ],
-   "fid": 752,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "多模态 / 视觉 / 语音",
-   "edu": "硕士",
-   "majors": [
-    "电子 / 通信",
-    "计算机 / 软件"
-   ],
-   "tags": [
-    "ai"
-   ],
-   "url": "https://join.qq.com/post_detail.html?postid=1231829074687944740"
-  },
-  {
    "id": "1231829074687944739",
    "title": "混元多模态-User Simulator in Multimodal Interaction",
    "project": "青云计划-实习生",
@@ -13538,8 +13512,7 @@
    ],
    "cities": [
     "深圳总部",
-    "北京",
-    "中国香港"
+    "北京"
    ],
    "fid": 76,
    "familyId": "2",
@@ -13988,7 +13961,6 @@
    "bgs": [
     "CDG",
     "CSIG",
-    "IEG",
     "PCG",
     "WXG"
    ],
@@ -20830,32 +20802,6 @@
     "ai"
    ],
    "url": "https://join.qq.com/post_detail.html?postid=1274481034578500637"
-  },
-  {
-   "id": "1274481034578500636",
-   "title": "混元多模态-多模态交互大模型的Model Merge",
-   "project": "青云计划-应届生",
-   "label": "应届毕业生 青云计划",
-   "type": "campus",
-   "bgs": [
-    "TEG"
-   ],
-   "cities": [
-    "北京"
-   ],
-   "fid": 752,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "多模态 / 视觉 / 语音",
-   "edu": "硕士",
-   "majors": [
-    "电子 / 通信",
-    "计算机 / 软件"
-   ],
-   "tags": [
-    "ai"
-   ],
-   "url": "https://join.qq.com/post_detail.html?postid=1274481034578500636"
   },
   {
    "id": "1274481034578500635",
