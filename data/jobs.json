@@ -1,23 +1,23 @@
 {
  "meta": {
-  "fetched_at": "2026-12-21T17:35:19+08:00",
-  "fetched_at_display": "2026-12-21 17:35",
-  "source_total": 866,
-  "source_count": 866,
-  "kept_count": 866,
+  "fetched_at": "2026-12-22T17:28:06+08:00",
+  "fetched_at_display": "2026-12-22 17:28",
+  "source_total": 863,
+  "source_count": 863,
+  "kept_count": 863,
   "intern_count": 507,
-  "campus_count": 359,
-  "ai_count": 533,
-  "game_count": 255,
-  "both_count": 148,
+  "campus_count": 356,
+  "ai_count": 532,
+  "game_count": 253,
+  "both_count": 146,
   "dropped_count": 0,
   "merged_duplicates": 0,
   "detail_cache_total": 894,
   "detail_fetched": 12,
   "detail_failed": 0,
   "subfamily_coverage": 0.994,
-  "edu_coverage": 0.681,
-  "major_coverage": 0.758,
+  "edu_coverage": 0.683,
+  "major_coverage": 0.759,
   "families": [
    {
     "name": "AI 研究",
@@ -37,11 +37,11 @@
    },
    {
     "name": "产品",
-    "count": 39
+    "count": 38
    },
    {
     "name": "市场",
-    "count": 35
+    "count": 33
    }
   ],
   "subFamilies": [
@@ -86,15 +86,15 @@
     "count": 18
    },
    {
-    "name": "战略投资",
-    "count": 17
-   },
-   {
     "name": "AI 数据 / 数据工程",
     "count": 16
    },
    {
     "name": "通用产品",
+    "count": 15
+   },
+   {
+    "name": "战略投资",
     "count": 15
    },
    {
@@ -111,7 +111,7 @@
    },
    {
     "name": "内容制作",
-    "count": 10
+    "count": 9
    },
    {
     "name": "游戏产品",
@@ -169,7 +169,7 @@
    },
    {
     "name": "本科",
-    "count": 95
+    "count": 94
    },
    {
     "name": "硕士",
@@ -207,13 +207,13 @@
    },
    {
     "name": "不限",
-    "count": 15
+    "count": 14
    }
   ],
   "projects": {
    "青云计划-实习生": 343,
    "青云计划-应届生": 255,
-   "应届毕业生": 104,
+   "应届毕业生": 101,
    "应届实习": 92,
    "日常实习": 67,
    "项目实习生": 5
@@ -221,15 +221,15 @@
   "cities": [
    {
     "name": "深圳总部",
-    "count": 563
+    "count": 562
    },
    {
     "name": "北京",
-    "count": 408
+    "count": 406
    },
    {
     "name": "上海",
-    "count": 258
+    "count": 257
    },
    {
     "name": "广州",
@@ -291,11 +291,11 @@
   "bgs": [
    {
     "name": "TEG",
-    "count": 286
+    "count": 285
    },
    {
     "name": "IEG",
-    "count": 251
+    "count": 249
    },
    {
     "name": "CSIG",
@@ -311,7 +311,7 @@
    },
    {
     "name": "CDG",
-    "count": 104
+    "count": 102
    },
    {
     "name": "S1",
@@ -458,7 +458,6 @@
    "type": "intern",
    "bgs": [
     "CDG",
-    "IEG",
     "PCG",
     "WXG"
    ],
@@ -475,8 +474,7 @@
    "edu": null,
    "majors": [],
    "tags": [
-    "ai",
-    "game"
+    "ai"
    ],
    "url": "https://join.qq.com/post_detail.html?postid=1283878456077394944"
   },
@@ -14272,7 +14270,6 @@
     "CSIG",
     "IEG",
     "PCG",
-    "TEG",
     "WXG"
    ],
    "cities": [
@@ -21323,32 +21320,6 @@
    "url": "https://join.qq.com/post_detail.html?postid=1274356447064759296"
   },
   {
-   "id": "1294744848557342720",
-   "title": "内容培训生-内容技术方向（含AIGC）",
-   "project": "应届毕业生",
-   "label": "应届毕业生",
-   "type": "campus",
-   "bgs": [
-    "IEG"
-   ],
-   "cities": [
-    "深圳总部"
-   ],
-   "fid": 83,
-   "familyId": "3",
-   "family": "产品",
-   "subFamily": "内容制作",
-   "edu": "本科",
-   "majors": [
-    "不限"
-   ],
-   "tags": [
-    "ai",
-    "game"
-   ],
-   "url": "https://join.qq.com/post_detail.html?postid=1294744848557342720"
-  },
-  {
    "id": "1284592104206836736",
    "title": "内容创作",
    "project": "应届毕业生",
@@ -21831,8 +21802,7 @@
     "IEG"
    ],
    "cities": [
-    "深圳总部",
-    "上海"
+    "深圳总部"
    ],
    "fid": 85,
    "familyId": "4",
@@ -22394,48 +22364,6 @@
    ],
    "tags": [],
    "url": "https://join.qq.com/post_detail.html?postid=1282707375417304064"
-  },
-  {
-   "id": "1277366755316311040",
-   "title": "投资分析",
-   "project": "应届毕业生",
-   "label": "应届毕业生",
-   "type": "campus",
-   "bgs": [
-    "CDG"
-   ],
-   "cities": [
-    "北京"
-   ],
-   "fid": 78,
-   "familyId": "5",
-   "family": "市场",
-   "subFamily": "战略投资",
-   "edu": null,
-   "majors": [],
-   "tags": [],
-   "url": "https://join.qq.com/post_detail.html?postid=1277366755316311040"
-  },
-  {
-   "id": "1277366754477467648",
-   "title": "投资运营分析师",
-   "project": "应届毕业生",
-   "label": "应届毕业生",
-   "type": "campus",
-   "bgs": [
-    "CDG"
-   ],
-   "cities": [
-    "北京"
-   ],
-   "fid": 78,
-   "familyId": "5",
-   "family": "市场",
-   "subFamily": "战略投资",
-   "edu": null,
-   "majors": [],
-   "tags": [],
-   "url": "https://join.qq.com/post_detail.html?postid=1277366754477467648"
   },
   {
    "id": "1315812653754702848",
