@@ -1,31 +1,31 @@
 {
  "meta": {
-  "fetched_at": "2026-12-22T17:28:06+08:00",
-  "fetched_at_display": "2026-12-22 17:28",
-  "source_total": 863,
-  "source_count": 863,
-  "kept_count": 863,
-  "intern_count": 507,
-  "campus_count": 356,
-  "ai_count": 532,
-  "game_count": 253,
-  "both_count": 146,
+  "fetched_at": "2026-12-25T14:53:23+08:00",
+  "fetched_at_display": "2026-12-25 14:53",
+  "source_total": 840,
+  "source_count": 840,
+  "kept_count": 840,
+  "intern_count": 496,
+  "campus_count": 344,
+  "ai_count": 514,
+  "game_count": 250,
+  "both_count": 145,
   "dropped_count": 0,
   "merged_duplicates": 0,
   "detail_cache_total": 894,
   "detail_fetched": 12,
   "detail_failed": 0,
   "subfamily_coverage": 0.994,
-  "edu_coverage": 0.683,
-  "major_coverage": 0.759,
+  "edu_coverage": 0.674,
+  "major_coverage": 0.752,
   "families": [
    {
     "name": "AI 研究",
-    "count": 593
+    "count": 571
    },
    {
     "name": "技术",
-    "count": 106
+    "count": 105
    },
    {
     "name": "设计",
@@ -47,23 +47,23 @@
   "subFamilies": [
    {
     "name": "多模态 / 视觉 / 语音",
-    "count": 216
+    "count": 202
    },
    {
     "name": "智能体 / 强化学习",
-    "count": 106
-   },
-   {
-    "name": "大语言模型 / NLP",
-    "count": 90
+    "count": 105
    },
    {
     "name": "AI 基础设施 / 系统与安全",
     "count": 87
    },
    {
+    "name": "大语言模型 / NLP",
+    "count": 85
+   },
+   {
     "name": "搜索 / 推荐 / 模型应用",
-    "count": 51
+    "count": 49
    },
    {
     "name": "软件开发",
@@ -135,7 +135,7 @@
    },
    {
     "name": "技术运营",
-    "count": 5
+    "count": 4
    },
    {
     "name": "项目管理",
@@ -169,41 +169,41 @@
    },
    {
     "name": "本科",
-    "count": 94
+    "count": 93
    },
    {
     "name": "硕士",
-    "count": 458
+    "count": 440
    },
    {
     "name": "博士",
-    "count": 36
+    "count": 32
    }
   ],
   "majors": [
    {
     "name": "计算机 / 软件",
-    "count": 571
+    "count": 548
    },
    {
     "name": "电子 / 通信",
-    "count": 259
+    "count": 254
    },
    {
     "name": "数理 / 统计",
-    "count": 236
+    "count": 231
    },
    {
     "name": "设计 / 艺术",
-    "count": 121
+    "count": 112
    },
    {
     "name": "人文 / 社科",
-    "count": 115
+    "count": 107
    },
    {
     "name": "金融 / 商科",
-    "count": 42
+    "count": 41
    },
    {
     "name": "不限",
@@ -211,9 +211,9 @@
    }
   ],
   "projects": {
-   "青云计划-实习生": 343,
-   "青云计划-应届生": 255,
-   "应届毕业生": 101,
+   "青云计划-实习生": 332,
+   "青云计划-应届生": 244,
+   "应届毕业生": 100,
    "应届实习": 92,
    "日常实习": 67,
    "项目实习生": 5
@@ -221,23 +221,23 @@
   "cities": [
    {
     "name": "深圳总部",
-    "count": 562
+    "count": 552
    },
    {
     "name": "北京",
-    "count": 406
+    "count": 402
    },
    {
     "name": "上海",
-    "count": 257
+    "count": 244
    },
    {
     "name": "广州",
-    "count": 144
+    "count": 145
    },
    {
     "name": "成都",
-    "count": 55
+    "count": 53
    },
    {
     "name": "杭州",
@@ -260,10 +260,6 @@
     "count": 3
    },
    {
-    "name": "合肥",
-    "count": 2
-   },
-   {
     "name": "南京",
     "count": 2
    },
@@ -277,10 +273,6 @@
    },
    {
     "name": "韶关",
-    "count": 1
-   },
-   {
-    "name": "芜湖",
     "count": 1
    },
    {
@@ -299,15 +291,15 @@
    },
    {
     "name": "CSIG",
-    "count": 224
+    "count": 205
    },
    {
     "name": "WXG",
-    "count": 203
+    "count": 200
    },
    {
     "name": "PCG",
-    "count": 107
+    "count": 108
    },
    {
     "name": "CDG",
@@ -6332,289 +6324,6 @@
    "url": "https://join.qq.com/post_detail.html?postid=1231829074692139064"
   },
   {
-   "id": "1231829074692139060",
-   "title": "优图实验室-高精3D生成技术研究",
-   "project": "青云计划-实习生",
-   "label": "实习生 青云计划",
-   "type": "intern",
-   "bgs": [
-    "CSIG"
-   ],
-   "cities": [
-    "上海"
-   ],
-   "fid": 753,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "智能体 / 强化学习",
-   "edu": "硕士",
-   "majors": [
-    "数理 / 统计",
-    "电子 / 通信",
-    "计算机 / 软件"
-   ],
-   "tags": [],
-   "url": "https://join.qq.com/post_detail.html?postid=1231829074692139060"
-  },
-  {
-   "id": "1231829074692139059",
-   "title": "优图实验室—高保真人像视频生成及应用研究",
-   "project": "青云计划-实习生",
-   "label": "实习生 青云计划",
-   "type": "intern",
-   "bgs": [
-    "CSIG"
-   ],
-   "cities": [
-    "上海"
-   ],
-   "fid": 752,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "多模态 / 视觉 / 语音",
-   "edu": "硕士",
-   "majors": [
-    "计算机 / 软件",
-    "设计 / 艺术"
-   ],
-   "tags": [],
-   "url": "https://join.qq.com/post_detail.html?postid=1231829074692139059"
-  },
-  {
-   "id": "1231829074692139058",
-   "title": "优图实验室—多模态理解与检索研究",
-   "project": "青云计划-实习生",
-   "label": "实习生 青云计划",
-   "type": "intern",
-   "bgs": [
-    "CSIG"
-   ],
-   "cities": [
-    "上海"
-   ],
-   "fid": 752,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "多模态 / 视觉 / 语音",
-   "edu": "硕士",
-   "majors": [
-    "计算机 / 软件"
-   ],
-   "tags": [
-    "ai"
-   ],
-   "url": "https://join.qq.com/post_detail.html?postid=1231829074692139058"
-  },
-  {
-   "id": "1231829074692139057",
-   "title": "优图实验室—面向内容安全的多模态鉴伪大模型研究",
-   "project": "青云计划-实习生",
-   "label": "实习生 青云计划",
-   "type": "intern",
-   "bgs": [
-    "CSIG"
-   ],
-   "cities": [
-    "上海"
-   ],
-   "fid": 752,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "多模态 / 视觉 / 语音",
-   "edu": "硕士",
-   "majors": [
-    "计算机 / 软件"
-   ],
-   "tags": [
-    "ai"
-   ],
-   "url": "https://join.qq.com/post_detail.html?postid=1231829074692139057"
-  },
-  {
-   "id": "1231829074692139056",
-   "title": "优图实验室—面向刷掌支付的多模态大模型研究",
-   "project": "青云计划-实习生",
-   "label": "实习生 青云计划",
-   "type": "intern",
-   "bgs": [
-    "CSIG"
-   ],
-   "cities": [
-    "上海"
-   ],
-   "fid": 752,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "多模态 / 视觉 / 语音",
-   "edu": "硕士",
-   "majors": [
-    "计算机 / 软件"
-   ],
-   "tags": [
-    "ai"
-   ],
-   "url": "https://join.qq.com/post_detail.html?postid=1231829074692139056"
-  },
-  {
-   "id": "1231829074692139054",
-   "title": "优图实验室—大规模原生多模态智能体研究",
-   "project": "青云计划-实习生",
-   "label": "实习生 青云计划",
-   "type": "intern",
-   "bgs": [
-    "CSIG"
-   ],
-   "cities": [
-    "上海"
-   ],
-   "fid": 751,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "大语言模型 / NLP",
-   "edu": "硕士",
-   "majors": [
-    "计算机 / 软件"
-   ],
-   "tags": [
-    "ai"
-   ],
-   "url": "https://join.qq.com/post_detail.html?postid=1231829074692139054"
-  },
-  {
-   "id": "1231829074692139053",
-   "title": "优图实验室—Agentic RAG相关技术研究",
-   "project": "青云计划-实习生",
-   "label": "实习生 青云计划",
-   "type": "intern",
-   "bgs": [
-    "CSIG"
-   ],
-   "cities": [
-    "深圳总部"
-   ],
-   "fid": 751,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "大语言模型 / NLP",
-   "edu": "硕士",
-   "majors": [
-    "人文 / 社科",
-    "数理 / 统计",
-    "电子 / 通信",
-    "计算机 / 软件"
-   ],
-   "tags": [
-    "ai"
-   ],
-   "url": "https://join.qq.com/post_detail.html?postid=1231829074692139053"
-  },
-  {
-   "id": "1231829074692139052",
-   "title": "优图实验室—图文(含OCR)多模态视觉细粒度理解研究",
-   "project": "青云计划-实习生",
-   "label": "实习生 青云计划",
-   "type": "intern",
-   "bgs": [
-    "CSIG"
-   ],
-   "cities": [
-    "合肥"
-   ],
-   "fid": 752,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "多模态 / 视觉 / 语音",
-   "edu": "硕士",
-   "majors": [
-    "人文 / 社科",
-    "计算机 / 软件",
-    "设计 / 艺术"
-   ],
-   "tags": [
-    "ai"
-   ],
-   "url": "https://join.qq.com/post_detail.html?postid=1231829074692139052"
-  },
-  {
-   "id": "1231829074692139050",
-   "title": "优图实验室—原生多模态infra技术研究",
-   "project": "青云计划-实习生",
-   "label": "实习生 青云计划",
-   "type": "intern",
-   "bgs": [
-    "CSIG"
-   ],
-   "cities": [
-    "上海"
-   ],
-   "fid": 752,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "多模态 / 视觉 / 语音",
-   "edu": "硕士",
-   "majors": [
-    "计算机 / 软件"
-   ],
-   "tags": [
-    "ai"
-   ],
-   "url": "https://join.qq.com/post_detail.html?postid=1231829074692139050"
-  },
-  {
-   "id": "1231829074692139049",
-   "title": "优图实验室—原生多模态预训练技术研究",
-   "project": "青云计划-实习生",
-   "label": "实习生 青云计划",
-   "type": "intern",
-   "bgs": [
-    "CSIG"
-   ],
-   "cities": [
-    "上海"
-   ],
-   "fid": 752,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "多模态 / 视觉 / 语音",
-   "edu": "博士",
-   "majors": [
-    "人文 / 社科",
-    "计算机 / 软件",
-    "设计 / 艺术"
-   ],
-   "tags": [
-    "ai"
-   ],
-   "url": "https://join.qq.com/post_detail.html?postid=1231829074692139049"
-  },
-  {
-   "id": "1231829074692139048",
-   "title": "优图实验室—原生多模态后训练技术研究",
-   "project": "青云计划-实习生",
-   "label": "实习生 青云计划",
-   "type": "intern",
-   "bgs": [
-    "CSIG"
-   ],
-   "cities": [
-    "深圳总部"
-   ],
-   "fid": 752,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "多模态 / 视觉 / 语音",
-   "edu": "博士",
-   "majors": [
-    "人文 / 社科",
-    "计算机 / 软件",
-    "设计 / 艺术"
-   ],
-   "tags": [
-    "ai"
-   ],
-   "url": "https://join.qq.com/post_detail.html?postid=1231829074692139048"
-  },
-  {
    "id": "1231829074692139047",
    "title": "微信搜索-大模型在搜索系统中的应用落地研究",
    "project": "青云计划-实习生",
@@ -11475,12 +11184,14 @@
     "CSIG",
     "IEG",
     "PCG",
-    "TEG"
+    "TEG",
+    "WXG"
    ],
    "cities": [
     "深圳总部",
     "北京",
-    "上海"
+    "上海",
+    "广州"
    ],
    "fid": 94,
    "familyId": "3",
@@ -12428,8 +12139,7 @@
    "cities": [
     "深圳总部",
     "北京",
-    "广州",
-    "成都"
+    "广州"
    ],
    "fid": 89,
    "familyId": "4",
@@ -13561,8 +13271,7 @@
    ],
    "cities": [
     "深圳总部",
-    "韶关",
-    "芜湖"
+    "韶关"
    ],
    "fid": 76,
    "familyId": "2",
@@ -13755,32 +13464,6 @@
     "game"
    ],
    "url": "https://join.qq.com/post_detail.html?postid=1284317968595231745"
-  },
-  {
-   "id": "1284317795630523392",
-   "title": "供应链管理",
-   "project": "应届毕业生",
-   "label": "应届毕业生",
-   "type": "campus",
-   "bgs": [
-    "CSIG"
-   ],
-   "cities": [
-    "深圳总部"
-   ],
-   "fid": 76,
-   "familyId": "2",
-   "family": "技术",
-   "subFamily": "技术运营",
-   "edu": "本科",
-   "majors": [
-    "数理 / 统计",
-    "电子 / 通信",
-    "计算机 / 软件",
-    "金融 / 商科"
-   ],
-   "tags": [],
-   "url": "https://join.qq.com/post_detail.html?postid=1284317795630523392"
   },
   {
    "id": "1284317542697182211",
@@ -14305,7 +13988,6 @@
     "深圳总部",
     "北京",
     "上海",
-    "成都",
     "杭州"
    ],
    "fid": 75,
@@ -16112,33 +15794,6 @@
    "url": "https://join.qq.com/post_detail.html?postid=1289994478656307200"
   },
   {
-   "id": "1289694571357701120",
-   "title": "优图实验室-原生多模态后训练技术研究",
-   "project": "青云计划-应届生",
-   "label": "应届毕业生 青云计划",
-   "type": "campus",
-   "bgs": [
-    "CSIG"
-   ],
-   "cities": [
-    "深圳总部"
-   ],
-   "fid": 752,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "多模态 / 视觉 / 语音",
-   "edu": "博士",
-   "majors": [
-    "人文 / 社科",
-    "计算机 / 软件",
-    "设计 / 艺术"
-   ],
-   "tags": [
-    "ai"
-   ],
-   "url": "https://join.qq.com/post_detail.html?postid=1289694571357701120"
-  },
-  {
    "id": "1289260972397445123",
    "title": "OVBU-统一多模态视频生成强化学习研究",
    "project": "青云计划-应届生",
@@ -16262,115 +15917,6 @@
     "ai"
    ],
    "url": "https://join.qq.com/post_detail.html?postid=1286744553994731520"
-  },
-  {
-   "id": "1286682452181794818",
-   "title": "优图实验室-多模态Code Agent 技术研究",
-   "project": "青云计划-应届生",
-   "label": "应届毕业生 青云计划",
-   "type": "campus",
-   "bgs": [
-    "CSIG"
-   ],
-   "cities": [
-    "深圳总部",
-    "北京",
-    "上海"
-   ],
-   "fid": 752,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "多模态 / 视觉 / 语音",
-   "edu": "硕士",
-   "majors": [
-    "计算机 / 软件"
-   ],
-   "tags": [
-    "ai"
-   ],
-   "url": "https://join.qq.com/post_detail.html?postid=1286682452181794818"
-  },
-  {
-   "id": "1286682452181794817",
-   "title": "优图实验室-图文(含OCR)多模态视觉细粒度理解研究",
-   "project": "青云计划-应届生",
-   "label": "应届毕业生 青云计划",
-   "type": "campus",
-   "bgs": [
-    "CSIG"
-   ],
-   "cities": [
-    "上海",
-    "合肥"
-   ],
-   "fid": 752,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "多模态 / 视觉 / 语音",
-   "edu": "硕士",
-   "majors": [
-    "人文 / 社科",
-    "计算机 / 软件",
-    "设计 / 艺术"
-   ],
-   "tags": [
-    "ai"
-   ],
-   "url": "https://join.qq.com/post_detail.html?postid=1286682452181794817"
-  },
-  {
-   "id": "1286682452181794816",
-   "title": "优图实验室-Agentic RAG相关技术研究",
-   "project": "青云计划-应届生",
-   "label": "应届毕业生 青云计划",
-   "type": "campus",
-   "bgs": [
-    "CSIG"
-   ],
-   "cities": [
-    "深圳总部"
-   ],
-   "fid": 751,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "大语言模型 / NLP",
-   "edu": "硕士",
-   "majors": [
-    "人文 / 社科",
-    "数理 / 统计",
-    "电子 / 通信",
-    "计算机 / 软件"
-   ],
-   "tags": [
-    "ai"
-   ],
-   "url": "https://join.qq.com/post_detail.html?postid=1286682452181794816"
-  },
-  {
-   "id": "1286682442098688000",
-   "title": "优图实验室-大模型Code Agent模型效果评估与优化研究",
-   "project": "青云计划-应届生",
-   "label": "应届毕业生 青云计划",
-   "type": "campus",
-   "bgs": [
-    "CSIG"
-   ],
-   "cities": [
-    "北京",
-    "上海"
-   ],
-   "fid": 751,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "大语言模型 / NLP",
-   "edu": "硕士",
-   "majors": [
-    "计算机 / 软件"
-   ],
-   "tags": [
-    "ai"
-   ],
-   "url": "https://join.qq.com/post_detail.html?postid=1286682442098688000"
   },
   {
    "id": "1284497026289312768",
@@ -16673,31 +16219,6 @@
    "url": "https://join.qq.com/post_detail.html?postid=1280285761769695232"
   },
   {
-   "id": "1280227308716025861",
-   "title": "优图实验室-原生多模态Infra技术研究",
-   "project": "青云计划-应届生",
-   "label": "应届毕业生 青云计划",
-   "type": "campus",
-   "bgs": [
-    "CSIG"
-   ],
-   "cities": [
-    "上海"
-   ],
-   "fid": 752,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "多模态 / 视觉 / 语音",
-   "edu": "硕士",
-   "majors": [
-    "计算机 / 软件"
-   ],
-   "tags": [
-    "ai"
-   ],
-   "url": "https://join.qq.com/post_detail.html?postid=1280227308716025861"
-  },
-  {
    "id": "1280227308716025859",
    "title": "腾讯地图-多模态大模型融合建图研究",
    "project": "青云计划-应届生",
@@ -16721,33 +16242,6 @@
     "ai"
    ],
    "url": "https://join.qq.com/post_detail.html?postid=1280227308716025859"
-  },
-  {
-   "id": "1280227308716025856",
-   "title": "优图实验室-原生多模态预训练技术研究",
-   "project": "青云计划-应届生",
-   "label": "应届毕业生 青云计划",
-   "type": "campus",
-   "bgs": [
-    "CSIG"
-   ],
-   "cities": [
-    "上海"
-   ],
-   "fid": 752,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "多模态 / 视觉 / 语音",
-   "edu": "博士",
-   "majors": [
-    "人文 / 社科",
-    "计算机 / 软件",
-    "设计 / 艺术"
-   ],
-   "tags": [
-    "ai"
-   ],
-   "url": "https://join.qq.com/post_detail.html?postid=1280227308716025856"
   },
   {
    "id": "1279259103218476033",
@@ -18738,33 +18232,6 @@
    "url": "https://join.qq.com/post_detail.html?postid=1277774706262778880"
   },
   {
-   "id": "1274781284287519744",
-   "title": "微信视频号-视频生成基座大模型算法研究",
-   "project": "青云计划-应届生",
-   "label": "应届毕业生 青云计划",
-   "type": "campus",
-   "bgs": [
-    "WXG"
-   ],
-   "cities": [
-    "深圳总部"
-   ],
-   "fid": 754,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "搜索 / 推荐 / 模型应用",
-   "edu": "硕士",
-   "majors": [
-    "数理 / 统计",
-    "电子 / 通信",
-    "计算机 / 软件"
-   ],
-   "tags": [
-    "ai"
-   ],
-   "url": "https://join.qq.com/post_detail.html?postid=1274781284287519744"
-  },
-  {
    "id": "1274736399219913734",
    "title": "腾讯营销—面向商业化场景的统一多模态表征大模型技术研究",
    "project": "青云计划-应届生",
@@ -19191,84 +18658,6 @@
     "ai"
    ],
    "url": "https://join.qq.com/post_detail.html?postid=1274481034578500758"
-  },
-  {
-   "id": "1274481034578500757",
-   "title": "微信游戏-生成式推荐系统研究",
-   "project": "青云计划-应届生",
-   "label": "应届毕业生 青云计划",
-   "type": "campus",
-   "bgs": [
-    "WXG"
-   ],
-   "cities": [
-    "深圳总部"
-   ],
-   "fid": 754,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "搜索 / 推荐 / 模型应用",
-   "edu": "硕士",
-   "majors": [
-    "计算机 / 软件"
-   ],
-   "tags": [
-    "ai",
-    "game"
-   ],
-   "url": "https://join.qq.com/post_detail.html?postid=1274481034578500757"
-  },
-  {
-   "id": "1274481034578500756",
-   "title": "微信游戏-用户数据驱动的交互式内容生成研究",
-   "project": "青云计划-应届生",
-   "label": "应届毕业生 青云计划",
-   "type": "campus",
-   "bgs": [
-    "WXG"
-   ],
-   "cities": [
-    "深圳总部"
-   ],
-   "fid": 752,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "多模态 / 视觉 / 语音",
-   "edu": "硕士",
-   "majors": [
-    "计算机 / 软件",
-    "设计 / 艺术"
-   ],
-   "tags": [
-    "game"
-   ],
-   "url": "https://join.qq.com/post_detail.html?postid=1274481034578500756"
-  },
-  {
-   "id": "1274481034578500755",
-   "title": "微信小游戏-基于游戏研发管线的Agentic Coding 研究",
-   "project": "青云计划-应届生",
-   "label": "应届毕业生 青云计划",
-   "type": "campus",
-   "bgs": [
-    "WXG"
-   ],
-   "cities": [
-    "深圳总部"
-   ],
-   "fid": 751,
-   "familyId": "7",
-   "family": "AI 研究",
-   "subFamily": "大语言模型 / NLP",
-   "edu": "硕士",
-   "majors": [
-    "计算机 / 软件",
-    "设计 / 艺术"
-   ],
-   "tags": [
-    "game"
-   ],
-   "url": "https://join.qq.com/post_detail.html?postid=1274481034578500755"
   },
   {
    "id": "1274481034578500754",
@@ -21404,6 +20793,7 @@
    "type": "campus",
    "bgs": [
     "CSIG",
+    "PCG",
     "WXG"
    ],
    "cities": [
@@ -22268,8 +21658,7 @@
     "IEG"
    ],
    "cities": [
-    "深圳总部",
-    "北京"
+    "深圳总部"
    ],
    "fid": 96,
    "familyId": "5",
@@ -22718,8 +22107,7 @@
     "S1"
    ],
    "cities": [
-    "深圳总部",
-    "北京"
+    "深圳总部"
    ],
    "fid": 328,
    "familyId": "6",
