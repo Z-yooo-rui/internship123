@@ -1,15 +1,15 @@
 {
  "meta": {
-  "fetched_at": "2026-12-25T14:53:23+08:00",
-  "fetched_at_display": "2026-12-25 14:53",
+  "fetched_at": "2026-12-25T23:06:03+08:00",
+  "fetched_at_display": "2026-12-25 23:06",
   "source_total": 840,
   "source_count": 840,
   "kept_count": 840,
   "intern_count": 496,
   "campus_count": 344,
   "ai_count": 514,
-  "game_count": 250,
-  "both_count": 145,
+  "game_count": 249,
+  "both_count": 144,
   "dropped_count": 0,
   "merged_duplicates": 0,
   "detail_cache_total": 894,
@@ -229,7 +229,7 @@
    },
    {
     "name": "上海",
-    "count": 244
+    "count": 243
    },
    {
     "name": "广州",
@@ -287,11 +287,11 @@
    },
    {
     "name": "IEG",
-    "count": 249
+    "count": 248
    },
    {
     "name": "CSIG",
-    "count": 205
+    "count": 204
    },
    {
     "name": "WXG",
@@ -13824,14 +13824,12 @@
    "label": "应届毕业生",
    "type": "campus",
    "bgs": [
-    "CSIG",
     "PCG",
     "WXG"
    ],
    "cities": [
     "深圳总部",
     "北京",
-    "上海",
     "广州"
    ],
    "fid": 93,
@@ -13887,7 +13885,6 @@
    "bgs": [
     "CDG",
     "CSIG",
-    "IEG",
     "PCG",
     "TEG",
     "WXG"
@@ -13908,8 +13905,7 @@
     "计算机 / 软件"
    ],
    "tags": [
-    "ai",
-    "game"
+    "ai"
    ],
    "url": "https://join.qq.com/post_detail.html?postid=1283126436643021824"
   },
